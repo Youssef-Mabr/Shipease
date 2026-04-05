@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+android/
+ios/
+lib/
+test/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+pubspec.lock
+pubspec.yaml
+analysis_options.yaml
+*.dart
+*.md
+*.iml
+.git/
+.gitignore
+
+# Data files
+*.csv
+training_data/
+synthetic_data.csv
+generate_training_data.py
+train_geographic.py
+test_geographic_api.py
+
+# Test files
+test_*.py
+*_test.py

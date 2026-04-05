@@ -1,0 +1,12 @@
+origin_country,destination_country,origin_lat,origin_lon,origin_continent,dest_lat,dest_lon,dest_continent,same_continent,distance_km,weight_kg,length_cm,width_cm,height_cm,courier,service_type,delivery_days,price_usd,service_name,timestamp,source
+USA,Malaysia,40.7128,-74.006,5,3.139,101.6869,1,0,15119.36,1.0,30,20,15,USPS,Express,8.0,76.07,Priority Mail International,2026-03-06T22:33:11.644873,Shippo API
+USA,Malaysia,40.7128,-74.006,5,3.139,101.6869,1,0,15119.36,1.0,30,20,15,USPS,Express,4.0,97.09,Priority Mail Express International,2026-03-06T22:33:11.644873,Shippo API
+USA,Malaysia,40.7128,-74.006,5,3.139,101.6869,1,0,15119.36,1.0,30,20,15,USPS,Express,15.0,47.65,First Class Package International Service,2026-03-06T22:33:11.644873,Shippo API
+USA,UK,40.7128,-74.006,5,51.5074,-0.1278,2,0,5570.22,1.0,30,20,15,USPS,Express,4.0,98.28,Priority Mail Express International,2026-03-06T22:33:14.437464,Shippo API
+USA,UK,40.7128,-74.006,5,51.5074,-0.1278,2,0,5570.22,1.0,30,20,15,USPS,Express,8.0,79.51,Priority Mail International,2026-03-06T22:33:14.438470,Shippo API
+USA,UK,40.7128,-74.006,5,51.5074,-0.1278,2,0,5570.22,1.0,30,20,15,USPS,Express,15.0,46.33,First Class Package International Service,2026-03-06T22:33:14.438470,Shippo API
+UK,USA,51.5074,-0.1278,2,40.7128,-74.006,5,0,5570.22,1.0,30,20,15,DPD UK,Express,,23.87,DPD Direct Tracked Mail,2026-03-06T22:33:18.294758,Shippo API
+UK,USA,51.5074,-0.1278,2,40.7128,-74.006,5,0,5570.22,1.0,30,20,15,DPD UK,Express,,20.4,DPD Air Classic,2026-03-06T22:33:18.294758,Shippo API
+UK,USA,51.5074,-0.1278,2,40.7128,-74.006,5,0,5570.22,1.0,30,20,15,DPD UK,Express,,46.42,DPD Air Express,2026-03-06T22:33:18.294758,Shippo API
+UK,Malaysia,51.5074,-0.1278,2,3.139,101.6869,1,0,10545.82,1.0,30,20,15,DPD UK,Express,,22.66,DPD Air Classic,2026-03-06T22:33:20.877610,Shippo API
+UK,Malaysia,51.5074,-0.1278,2,3.139,101.6869,1,0,10545.82,1.0,30,20,15,DPD UK,Express,,23.65,DPD Air Express,2026-03-06T22:33:20.877610,Shippo API

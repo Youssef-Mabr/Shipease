@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "338282650124",
+    "project_id": "shipease-4c55c",
+    "storage_bucket": "shipease-4c55c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338282650124:android:b735e4330934e28f4e6c29",
+        "android_client_info": {
+          "package_name": "com.youssef.shipease.shipease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338282650124-lf28lk62rgg05jdvpfo8u0ek5rh7pae2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.youssef.shipease.shipease",
+            "certificate_hash": "073f76f554447ef447ef31ab56c3cec289370a1e"
+          }
+        },
+        {
+          "client_id": "338282650124-ua7surb336plv0olnr9cb4v0naugfcib.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk1wB-fPYb0fDC9vc5Uzotlqk9gJ7y3qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338282650124-ua7surb336plv0olnr9cb4v0naugfcib.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

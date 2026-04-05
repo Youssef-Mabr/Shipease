@@ -1,0 +1,30 @@
+{
+  "trained_at": "2026-04-01T09:36:40.545320",
+  "total_records": 12300,
+  "train_r2_score": 0.9704662586506791,
+  "test_r2_score": 0.9341213297085759,
+  "mae": 25.16553519824779,
+  "rmse": 44.35201528491109,
+  "features": [
+    "origin_lat",
+    "origin_lon",
+    "origin_continent",
+    "dest_lat",
+    "dest_lon",
+    "dest_continent",
+    "same_continent",
+    "distance_km",
+    "weight_kg",
+    "length_cm",
+    "width_cm",
+    "height_cm",
+    "volume_cm3",
+    "dim_weight_kg",
+    "billable_weight_kg",
+    "service_type_encoded",
+    "is_fragile",
+    "is_insured"
+  ],
+  "model_type": "RandomForestRegressor_Geographic",
+  "note": "Uses lat/lon/continent - works for ANY country dynamically!"
+}
